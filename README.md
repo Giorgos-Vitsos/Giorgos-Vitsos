@@ -1,14 +1,68 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=160&color=0d1117&text=Giorgos%20Vitsos&fontColor=ff6e96&fontSize=56&fontAlignY=42&desc=engine%20%E2%80%A2%20graphics%20%E2%80%A2%20game%20systems&descAlignY=72&descSize=18&animation=fadeIn" width="100%" />
+</p>
 
-Hi there, I'm Giorgos from Greece! <br><br>I'm an undergraduate Computer Science student, specialising in engine/game system programming, with a passion for learning new things and being creative. <br><br>Currently, working on my own graphics engine and expanding my knowledge in Computer Graphics and 3D environment development.<br>
+<p align="center">
+  <a href="https://github.com/Giorgos-Vitsos">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=FF6E96&center=true&vCenter=true&width=600&lines=%3E+initializing+renderer...;%3E+building+a+graphics+engine+from+scratch;%3E+sculpting+low-poly+worlds+in+Blender;%3E+breaking+shaders%2C+then+fixing+them;%3E+a.k.a.+GameTheClown" alt="Typing SVG" />
+  </a>
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=giorgos-vitsos&label=Profile%20views&color=0e75b6&style=flat" alt="giorgos-vitsos" /> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=giorgos-vitsos&label=PROFILE%20VIEWS&color=ff6e96&style=for-the-badge" alt="profile views" />
+</p>
 
+## `> whoami`
 
-#  GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Giorgos-Vitsos&theme=calm_pink&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Giorgos-Vitsos&theme=calm_pink&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Giorgos-Vitsos&theme=calm_pink&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-#  Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vitsosgiorgos) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giorgos-vitsos)
+```cpp
+// giorgos.hpp — compiled in Greece
+struct Developer {
+    const char* name      = "Giorgos Vitsos";
+    const char* alias     = "GameTheClown";
+    const char* role      = "CS Undergrad @ University of Crete";
+    const char* focus[3]  = { "Engine Programming", "Game Systems", "Computer Graphics" };
+    const char* currently = "Writing my own graphics engine & 3D environments";
+    const char* previous  = "VR Dev Intern @ ORamaVR (Unity / medical VR)";
+    const char* art_style = "Low-poly";
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+    void loop() {
+        while (alive) { learn(); create(); ship(); }
+    }
+};
+```
+
+## `> ls ./toolkit`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,md&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=unity,blender,ps,git,mysql&theme=dark" />
+</p>
+
+## `> render --stats`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=Giorgos-Vitsos&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff6e96&icon_color=79dafa&text_color=c9d1d9&ring_color=ff6e96&include_all_commits=false&count_private=false" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Giorgos-Vitsos&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff6e96&text_color=c9d1d9&langs_count=6" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Giorgos-Vitsos&hide_border=true&background=0d1117&ring=ff6e96&fire=ff6e96&currStreakLabel=79dafa&sideLabels=79dafa&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Giorgos-Vitsos&bg_color=0d1117&color=c9d1d9&line=ff6e96&point=79dafa&area=true&area_color=ff6e96&hide_border=true&custom_title=commit%20frame-time%20graph" width="100%" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Giorgos-Vitsos/Giorgos-Vitsos/output/snake-dark.svg" />
+    <img alt="snake eating contributions" src="https://raw.githubusercontent.com/Giorgos-Vitsos/Giorgos-Vitsos/output/snake.svg" />
+  </picture>
+</p>
+
+## `> ping --socials`
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/giorgos-vitsos"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=79dafa" /></a>
+  <a href="https://instagram.com/vitsosgiorgos"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=ff6e96" /></a>
+</p>
